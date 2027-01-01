@@ -1,0 +1,35 @@
+{
+  "taxRate": 2.5,
+  "guestName": "QA Test Guest",
+  "staff": {
+    "waiter": "Ravi Kumar",
+    "barWaiter": "knr",
+    "cashier": "avr",
+    "barCashier": "Suresh Rao"
+  },
+  "restaurantMenu": {
+    "idly": { "category": "Breakfast", "dish": "IDLY", "price": 50, "roomPrice": 57, "kitchen": true },
+    "plainDosa": { "category": "Breakfast", "dish": "PLAIN DOSA", "price": 70, "roomPrice": 79, "kitchen": true },
+    "water": { "category": "Refrigerator (Cold Drinks)", "dish": "MINERAL WATER (1Lt)", "price": 20, "roomPrice": 23, "kitchen": false },
+    "tea": { "category": "Hot Pot (Hot Beverages)", "dish": "TEA", "price": 25, "roomPrice": 28, "kitchen": false }
+  },
+  "barMenu": {
+    "redLabel": { "category": "Scotch Whisky", "dish": "Red Label", "price": 500, "roomPrice": 567, "kitchen": false },
+    "imperialBlue": { "category": "Premium Whisky-60ml", "dish": "Imperial Blue", "price": 90, "roomPrice": 102, "kitchen": false },
+    "blackGold": { "category": "Brandy", "dish": "Black & Gold", "price": 120, "roomPrice": 136, "kitchen": false },
+    "chicken65": { "category": "Chicken Snacks", "dish": "Chicken - 65", "price": 300, "roomPrice": 340, "kitchen": true }
+  },
+  "otherItems": {
+    "kitchenCurry": { "dish": "QA SPECIAL CURRY", "veg": true, "kitchen": true, "price": 100, "qty": 2 },
+    "napkins": { "dish": "QA NAPKIN PACK", "veg": true, "kitchen": false, "price": 30, "qty": 1 },
+    "iceBucket": { "dish": "QA ICE BUCKET", "veg": true, "kitchen": false, "price": 50, "qty": 1 }
+  },
+  "cancelReason": "QA automation - test cancel",
+  "complimentary": {
+    "defaultReason": "Guest complaint / service recovery",
+    "reason": "Regular customer goodwill",
+    "approver": "QA automation",
+    "logReason": "Entire bill complimentary"
+  },
+  "cashTendered": 500
+}

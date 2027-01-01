@@ -1,0 +1,24 @@
+{
+  "waiterName": "Ravi Kumar",
+  "taxRate": 2.5,
+  "defaultGuests": 2,
+  "mixedOrder": [
+    { "category": "Breakfast", "dish": "IDLY", "price": 50, "qty": 2, "kitchen": true },
+    { "category": "Refrigerator (Cold Drinks)", "dish": "MINERAL WATER (1Lt)", "price": 20, "qty": 1, "kitchen": false }
+  ],
+  "nonKitchenOrder": [
+    { "category": "Hot Pot (Hot Beverages)", "dish": "TEA", "price": 25, "qty": 1, "kitchen": false },
+    { "category": "Refrigerator (Cold Drinks)", "dish": "SOFT DRINK PET BOTTLE (600ML)", "price": 40, "qty": 1, "kitchen": false }
+  ],
+  "addMoreItem": { "category": "Breakfast", "dish": "VADA", "price": 70, "qty": 1, "kitchen": true },
+  "singleKitchenItem": { "category": "Breakfast", "dish": "UTTAPPAM", "price": 60, "qty": 1, "kitchen": true },
+  "split": {
+    "defaultGuests": 1,
+    "increaseBy": 1,
+    "item": { "category": "Breakfast", "dish": "UTTAPPAM", "price": 60, "qty": 1, "kitchen": true }
+  },
+  "cancelReason": "QA automation - test cancel",
+  "defects": {
+    "emptyOrderStuck": "Cancelling every item leaves an empty ₹0 order with table occupied"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "defaultGuests": 2,
+  "minGuests": 1,
+  "increaseBy": 2,
+  "decreaseBy": 1,
+  "waiterName": "Ravi Kumar"
+}

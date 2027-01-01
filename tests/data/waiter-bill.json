@@ -1,0 +1,73 @@
+{
+  "removal": {
+    "removeButton": { "category": "Hot Pot (Hot Beverages)", "dish": "TEA" },
+    "menuDecrease": { "category": "Refrigerator (Cold Drinks)", "dish": "MINERAL WATER (1Lt)" },
+    "cartDecrease": { "category": "Salad Platter", "dish": "GREEN SALAD" },
+    "companion": { "category": "Breakfast", "dish": "IDLY" },
+    "lastItem": { "category": "Soups", "dish": "CREAM OF TOMATO SOUP" }
+  },
+  "emptyTotals": {
+    "subtotal": "₹0.00",
+    "cgst": "₹0.00",
+    "sgst": "₹0.00",
+    "roundOff": null,
+    "total": "₹0.00"
+  },
+  "multiItem": {
+    "raise": { "dish": "IDLY", "qty": 3 }
+  },
+  "roundingCases": [
+    {
+      "name": "IDLY x1 - round off +0.50 rounds up",
+      "items": [{ "category": "Breakfast", "dish": "IDLY", "qty": 1 }],
+      "expected": { "subtotal": "₹50.00", "cgst": "₹1.25", "sgst": "₹1.25", "roundOff": "₹0.50", "total": "₹53.00" }
+    },
+    {
+      "name": "IDLY x2 - round off row hidden",
+      "items": [{ "category": "Breakfast", "dish": "IDLY", "qty": 2 }],
+      "expected": { "subtotal": "₹100.00", "cgst": "₹2.50", "sgst": "₹2.50", "roundOff": null, "total": "₹105.00" }
+    },
+    {
+      "name": "subtotal 2185 (IDLY x3, no TEA) - per-line GST half-up gives round off -0.26",
+      "items": [
+        { "category": "Breakfast", "dish": "IDLY", "qty": 3 },
+        { "category": "Soups", "dish": "CREAM OF TOMATO SOUP" },
+        { "category": "Veg Starters", "dish": "ONION PAKODA" },
+        { "category": "Non-Veg Starters", "dish": "SCHEZWAN CHICKEN" },
+        { "category": "Tandoori", "dish": "TANDOORI HALF" },
+        { "category": "Indian Section (Veg)", "dish": "CORN CAPSICUM MASALA" },
+        { "category": "Indian Section (Non-Veg)", "dish": "CHICKEN CURRY (BL)" },
+        { "category": "Indian Bread", "dish": "PULKA(2)" },
+        { "category": "Rice & Noodles", "dish": "VEG FRIED RICE" },
+        { "category": "Thali", "dish": "VEG THALI" },
+        { "category": "Salad Platter", "dish": "GREEN SALAD" },
+        { "category": "Special Items", "dish": "BAMBOO CHICKEN (PLATE)" },
+        { "category": "Refrigerator (Cold Drinks)", "dish": "MINERAL WATER (1Lt)" }
+      ],
+      "expected": { "subtotal": "₹2,185.00", "cgst": "₹54.63", "sgst": "₹54.63", "roundOff": "₹-0.26", "total": "₹2,294.00" }
+    },
+    {
+      "name": "subtotal 2095 (IDLY x3, no TEA/water/salad) - round off +0.24",
+      "items": [
+        { "category": "Breakfast", "dish": "IDLY", "qty": 3 },
+        { "category": "Soups", "dish": "CREAM OF TOMATO SOUP" },
+        { "category": "Veg Starters", "dish": "ONION PAKODA" },
+        { "category": "Non-Veg Starters", "dish": "SCHEZWAN CHICKEN" },
+        { "category": "Tandoori", "dish": "TANDOORI HALF" },
+        { "category": "Indian Section (Veg)", "dish": "CORN CAPSICUM MASALA" },
+        { "category": "Indian Section (Non-Veg)", "dish": "CHICKEN CURRY (BL)" },
+        { "category": "Indian Bread", "dish": "PULKA(2)" },
+        { "category": "Rice & Noodles", "dish": "VEG FRIED RICE" },
+        { "category": "Thali", "dish": "VEG THALI" },
+        { "category": "Special Items", "dish": "BAMBOO CHICKEN (PLATE)" }
+      ],
+      "expected": { "subtotal": "₹2,095.00", "cgst": "₹52.38", "sgst": "₹52.38", "roundOff": "₹0.24", "total": "₹2,200.00" }
+    }
+  ],
+  "sendOrder": {
+    "items": [
+      { "category": "Breakfast", "dish": "IDLY", "qty": 3, "note": "less spicy" },
+      { "category": "Soups", "dish": "CREAM OF TOMATO SOUP", "qty": 1, "note": "no cream" }
+    ]
+  }
+}

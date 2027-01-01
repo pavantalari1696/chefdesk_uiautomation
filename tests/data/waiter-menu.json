@@ -1,0 +1,38 @@
+{
+  "categories": [
+    { "category": "Breakfast", "dish": "IDLY", "price": 50 },
+    { "category": "Soups", "dish": "CREAM OF TOMATO SOUP", "price": 80 },
+    { "category": "Veg Starters", "dish": "ONION PAKODA", "price": 120 },
+    { "category": "Non-Veg Starters", "dish": "SCHEZWAN CHICKEN", "price": 250 },
+    { "category": "Tandoori", "dish": "TANDOORI HALF", "price": 350 },
+    { "category": "Indian Section (Veg)", "dish": "CORN CAPSICUM MASALA", "price": 180 },
+    { "category": "Indian Section (Non-Veg)", "dish": "CHICKEN CURRY (BL)", "price": 275 },
+    { "category": "Indian Bread", "dish": "PULKA(2)", "price": 40 },
+    { "category": "Rice & Noodles", "dish": "VEG FRIED RICE", "price": 150 },
+    { "category": "Thali", "dish": "VEG THALI", "price": 200 },
+    { "category": "Salad Platter", "dish": "GREEN SALAD", "price": 70 },
+    { "category": "Special Items", "dish": "BAMBOO CHICKEN (PLATE)", "price": 300 },
+    { "category": "Hot Pot (Hot Beverages)", "dish": "TEA", "price": 25 },
+    { "category": "Refrigerator (Cold Drinks)", "dish": "MINERAL WATER (1Lt)", "price": 20 }
+  ],
+  "cartMatchDish": { "category": "Veg Starters", "dish": "ONION PAKODA" },
+  "quantityDish": {
+    "category": "Breakfast",
+    "dish": "IDLY",
+    "afterMenuIncrease": { "qty": 2, "lineTotal": "₹100.00", "subtotal": "₹100.00" },
+    "afterCartIncrease": {
+      "qty": 3,
+      "lineTotal": "₹150.00",
+      "subtotal": "₹150.00",
+      "cgst": "₹3.75",
+      "sgst": "₹3.75",
+      "roundOff": "₹0.50",
+      "total": "₹158.00"
+    }
+  },
+  "notes": [
+    { "category": "Breakfast", "dish": "IDLY", "note": "less spicy" },
+    { "category": "Soups", "dish": "CREAM OF TOMATO SOUP", "note": "no cream" }
+  ],
+  "noteSwitchCategory": "Soups"
+}

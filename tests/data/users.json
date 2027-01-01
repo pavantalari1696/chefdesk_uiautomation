@@ -1,0 +1,62 @@
+{
+  "captcha": "11111",
+  "restaurant_1": [
+    {
+      "username": "ravi",
+      "role": "waiter",
+      "password": "Ravi@82#Km91"
+    },
+    {
+      "username": "knr",
+      "role": "bar_waiter",
+      "password": "Knr#74Lp@291"
+    },
+    {
+      "username": "vikram",
+      "role": "kitchen",
+      "password": "Vik@93#Qm728"
+    },
+    {
+      "username": "avr",
+      "role": "cashier",
+      "password": "Avr$61Tk@835"
+    },
+    {
+      "username": "suresh",
+      "role": "bar_cashier",
+      "password": "Sur#82Mp!491"
+    },
+    {
+      "username": "somanadh",
+      "role": "manager",
+      "password": "somanadh@2026"
+    }
+  ],
+  "restaurant_2": [
+    {
+      "username": "ammani",
+      "role": "waiter",
+      "password": "Amn@57#Lp829"
+    },
+    {
+      "username": "pallavi",
+      "role": "bar_waiter",
+      "password": "Pal#91Vr@624"
+    },
+    {
+      "username": "sravanthi",
+      "role": "kitchen",
+      "password": "Sra@68#Nk315"
+    },
+    {
+      "username": "ashok",
+      "role": "cashier",
+      "password": "Ash#42Km@817"
+    },
+    {
+      "username": "govind",
+      "role": "bar_cashier",
+      "password": "Gov@73#Rt926"
+    }
+  ]
+}

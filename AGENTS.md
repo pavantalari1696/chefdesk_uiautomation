@@ -1,0 +1,1 @@
+D:/Automation/chefdesk/.github/copilot-instructions.md
